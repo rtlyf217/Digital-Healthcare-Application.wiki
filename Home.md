@@ -8,7 +8,7 @@ Priorities :
 2. Usability
 3. Reliability
 
-**Common concerns for non-functional requirements : **
+**Common concerns for non-functional requirements to be kept in mind**
 
 **Scalability**
 
