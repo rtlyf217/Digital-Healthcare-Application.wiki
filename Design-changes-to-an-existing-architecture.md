@@ -25,6 +25,7 @@ Patients and personnel could use the same user interface, both seeing functional
 
 
 Existing Design : Integration between External Data Service of both Digital healthcare and Partner Hospital will take place **once a day**
+
 **Review** : 
 Automatic request from External Data Service of Digital Healthcare must be sent to keep updated with data.
 This way Digital Healthcare doesn’t have to know how data is stored in the partner hospital. They only need to know what kind of request to send to them and the data format to expect on their response.
