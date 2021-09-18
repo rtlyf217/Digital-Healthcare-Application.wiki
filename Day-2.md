@@ -14,6 +14,7 @@ This requirement is not measurable and needs to define a specific part of the re
 2. Video quality needs to be good enough to have users feeling comfortable.
 
 _Reformulation required_
+
 2. Doctor appointment registration must be fast : 
 It’s a good target to aim for users feeling good, but measuring feelings is difficult. Some testable measurements should be agreed on with the client.
 
@@ -23,6 +24,7 @@ It’s a good target to aim for users feeling good, but measuring feelings is di
 3. The system needs to be secure in all possible ways.
 
 _Reformulation required_
+
 3. The system needs to be secure in all possible ways.
 This requirement is not clear and is more like a heading to a list of all security requirements than one clearly defined requirement.
 
@@ -31,6 +33,7 @@ This requirement is not clear and is more like a heading to a list of all securi
 2. The website must be compatible with all major browsers, i.e. the latest versions of Firefox, Chrome and Edge (Chromium)
 
 _Reformulation required_
+
 1. The application must always be available to any user
 It is very expensive and often impossible to ensure 100% availability. 
 This is not even necessary for this system, as it is not used in emergency situations. This requirement is not realistic.
