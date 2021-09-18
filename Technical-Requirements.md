@@ -1,4 +1,7 @@
 # Technical requirements suggested by the client 
+# Understanding priorities and formulating measurable requirements
+
+
 
 **System performance :**
 1. Doctor appointment registration must be fast
